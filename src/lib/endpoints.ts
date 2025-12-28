@@ -1,7 +1,7 @@
 // const baseUrl = "http://127.0.0.1:3001";
 // const baseUrl = "https://fastapi3-production.up.railway.app";
-const baseUrl = "https://fastapi-data-1-nc7j.onrender.com";
-//const baseUrl = "http://127.0.0.1:3000";
+//const baseUrl = "https://fastapi-data-1-nc7j.onrender.com"; //CHANGE TO PRODUCTION
+export const baseUrl = "http://34.220.92.143:3000";
 // const baseUrl = "http://vivecolbalancer-939205903.us-west-2.elb.amazonaws.com";
 // const baseUrl = "https://medium-server3.vercel.app/api/transactions";
 // const baseUrl = "http://localhost:3000";
